@@ -6,6 +6,13 @@
 
 Tiny Node run-length encoder: reads /input, writes /output.
 
+## How it works
+
+The program finds the single case file in the input directory, drops the
+count line, and rewrites every maximal run of one letter as its length
+followed by the letter, so AAABBC becomes 3A2B1C. The answer lands in the
+output directory under the same case id with an .out extension.
+
 ## Run it
 
 ```sh
